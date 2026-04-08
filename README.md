@@ -4,7 +4,7 @@
 
 ---
 
-## 📖 The Journey
+## The Journey
 
 This portfolio tells the story of building a complete cloud platform for a growing startup over 12 months as they scaled from 2 to 15 developers.
 
@@ -12,7 +12,7 @@ This portfolio tells the story of building a complete cloud platform for a growi
 
 ---
 
-## 🎯 Phase 1: The MVP (Months 1-6, Team: 2→5 developers)
+## Phase 1: The MVP (Months 1-6, Team: 2→5 developers)
 
 ### The Crisis
 
@@ -49,7 +49,7 @@ This portfolio tells the story of building a complete cloud platform for a growi
 
 ---
 
-## 🚀 Phase 2: Scaling Infrastructure (Months 7-12, Team: 5→15 developers)
+## Phase 2: Scaling Infrastructure (Months 7-12, Team: 5→15 developers)
 
 ### The New Problem
 
@@ -83,7 +83,7 @@ This portfolio tells the story of building a complete cloud platform for a growi
 
 ---
 
-## 🏗️ Complete System Architecture
+## Complete System Architecture
 ```
 ┌──────────────────────────────────────────────────────────────────┐
 │                     GitHub Actions CI/CD                          │
@@ -112,7 +112,7 @@ This portfolio tells the story of building a complete cloud platform for a growi
 
 ---
 
-## 💡 Key Technical Decisions
+## Key Technical Decisions
 
 ### Serverless-First Architecture
 **Decision:** Lambda + DynamoDB instead of EC2 + RDS  
@@ -141,7 +141,7 @@ This portfolio tells the story of building a complete cloud platform for a growi
 
 ---
 
-## 📊 Overall Impact
+## Overall Impact
 
 | Business Metric | Result |
 |-----------------|--------|
@@ -154,7 +154,7 @@ This portfolio tells the story of building a complete cloud platform for a growi
 
 ---
 
-## 🛠️ Complete Technology Stack
+## Complete Technology Stack
 
 **Infrastructure:** AWS VPC, Subnets, NAT Gateway, Internet Gateway, Route Tables, VPC Endpoints
 
@@ -170,7 +170,7 @@ This portfolio tells the story of building a complete cloud platform for a growi
 
 ---
 
-## 📁 Repository Links
+## Repository Links
 
 | Component | Repository | Phase |
 |-----------|------------|-------|
@@ -179,7 +179,7 @@ This portfolio tells the story of building a complete cloud platform for a growi
 
 ---
 
-## 👨‍💻 Author
+## Author
 
 **Akunna Ndubuisi**  
 AWS Certified Solutions Architect  
