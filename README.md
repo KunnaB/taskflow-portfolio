@@ -14,7 +14,20 @@ This portfolio tells the story of building a complete cloud platform for a growi
 
 ## Phase 1: The MVP (Months 1-6, Team: 2→5 developers)
 
-### The Crisis
+### The Business Need
+
+A productivity startup with 5,000 users managing tasks across web and mobile. Running on two EC2 instances costing $120/month.
+
+**The Problem:**
+
+- **Unpredictable traffic:** 2,000 users during work hours, only 200 at night. Paying for servers running 24/7 even when barely used.
+- **Server crashes:** Featured on Twitter, traffic jumped 5x in an hour, servers crashed. 30 minutes downtime. Users couldn't access tasks, angry reviews.
+- **Database connection limits:** RDS hitting connection limits during spikes. "Too many connections" errors blocking new requests.
+- **Maintenance overhead:** 2-person team spending hours each week patching servers and fixing scaling issues.
+
+**Need:** API that scales automatically, costs less when quiet, doesn't crash during spikes, requires zero server maintenance.
+
+### The Operational Crisis
 
 *"Last week, we deployed broken code to production. Our task creation endpoint went down. We didn't notice for 45 minutes because we have no monitoring - we found out from customer complaints.*
 
